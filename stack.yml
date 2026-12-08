@@ -1,0 +1,9 @@
+name: external-secrets
+title: External Secrets Operator
+icon: external-secrets
+docs: https://wodby.com/docs/2.0/stacks/catalog/system/
+services:
+- name: external-secrets
+  title: External Secrets Operator
+  service: external-secrets
+  required: true
